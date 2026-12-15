@@ -8,6 +8,7 @@
 
 ### Changed
 
+- lefthook の版を `mise.toml` で固定した（これまで、ローカルの導入手順は版を指定していなかった）。開発の準備に `mise install` が必要になる（`mise activate` で有効化するか、コマンドに `mise exec --` を付ける）。CI は lefthook を使わないため変更なし。
 - CI の Codecov アップロードの認証を、`CODECOV_TOKEN` から OIDC（`use_oidc: true`）に切り替えました。
 
 ### Fixed

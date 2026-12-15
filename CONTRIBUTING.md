@@ -11,7 +11,7 @@ dsx へのコントリビューションに興味を持っていただきあり�
 | Go 1.26 以上 | 言語ランタイム | [go.dev/dl](https://go.dev/dl/) |
 | [Task](https://taskfile.dev/) | タスクランナー | `go install github.com/go-task/task/v3/cmd/task@latest` |
 | [golangci-lint](https://golangci-lint.run/) | 静的解析 | `go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest` |
-| [lefthook](https://github.com/evilmartians/lefthook) | Git フック管理 | `go install github.com/evilmartians/lefthook@latest` |
+| [lefthook](https://github.com/evilmartians/lefthook) | Git フック管理 | `mise install`（版は `mise.toml`。`mise activate` で有効化するか、コマンドに `mise exec --` を付ける） |
 | [gitleaks](https://github.com/gitleaks/gitleaks) | シークレット検出 | `task secrets:install` |
 
 ### 初期セットアップ
