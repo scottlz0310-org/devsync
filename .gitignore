@@ -37,3 +37,7 @@ go.work
 
 # Claude Code (個人設定・worktree 作業領域)
 .claude/
+
+# 環境変数（テンプレートだけ追跡する）
+.env.*
+!.env.example
