@@ -10,6 +10,10 @@
 
 - CI の Codecov アップロードの認証を、`CODECOV_TOKEN` から OIDC（`use_oidc: true`）に切り替えました。
 
+### Fixed
+
+- `ci.yml` の gitleaks の実行で、コマンド置換を引用符で囲み、共有の `workflow-lint`（shellcheck の SC2046）の指摘を解消しました。
+
 ## [0.18.0] - 2026-12-02
 
 ### Added
