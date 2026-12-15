@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- CI の Codecov アップロードの認証を、`CODECOV_TOKEN` から OIDC（`use_oidc: true`）に切り替えました。
+
 ## [0.18.0] - 2026-12-02
 
 ### Added
