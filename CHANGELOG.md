@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- 共有 lint（`scottlz0310/.github` の `workflow-lint` と `data-lint`）を、commit 時（lefthook）と CI に導入した。ワークフローの構文と意味、JSON / YAML の構文を検査する。
+
 ### Changed
 
 - `.gitattributes` を、Go のソースとシェルスクリプトだけの LF 固定から、リポジトリ全体を LF に固定する指定（`* text=auto eol=lf`）に変えた。CRLF のまま保存されていた `LICENSE`、`AGENTS.md`、`SECURITY.md`、`.gitignore`、`.devcontainer/devcontainer.json` を LF にした。
